@@ -1,4 +1,7 @@
 target/
 .idea/
 .vscode/
-notes/
+notes/.DS_Store
+.env
+**/*.rs.bk
+*.log
